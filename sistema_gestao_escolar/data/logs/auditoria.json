@@ -1,0 +1,574 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2025-09-06 10:36:33",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "94bab997786c040c048112bd0b78c7854113012d3a9035f2ff48d380b579738f"
+    },
+    {
+        "id": 2,
+        "timestamp": "2025-09-06 10:38:21",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "346905038b58f11a7de7229d788e19f607563934daa768aa6c2ba53d30de9c21"
+    },
+    {
+        "id": 3,
+        "timestamp": "2025-09-06 11:34:24",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "f2290c9c14b4edee344f8685d2113b3c861bf888f7aa34b1565a36e2e0c9046d"
+    },
+    {
+        "id": 4,
+        "timestamp": "2025-09-06 12:13:46",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "9597114f5e0f34670fce918a578da596920bbe387a6a2b370a1a761a148b3b55"
+    },
+    {
+        "id": 5,
+        "timestamp": "2025-09-06 14:57:00",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "d71e804cd4874fb1b7af19c603ff16b309cbbe66926739351b849ac5164f8fce"
+    },
+    {
+        "id": 6,
+        "timestamp": "2025-09-06 22:29:07",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "f04886e47fb769552ac6eb172e829b326908481642b3fdbdbf7f88d099252954"
+    },
+    {
+        "id": 7,
+        "timestamp": "2025-09-07 03:04:43",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "9621eadced1cb77a3d2a581ad82ccc7f5b0d8d29098706bcef5a6524f383f6c5"
+    },
+    {
+        "id": 8,
+        "timestamp": "2025-09-07 20:40:32",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "b7e33b933bbc4d26cf454d4deaa08d62155dfc430c4828c57d03a6ed95dd397d"
+    },
+    {
+        "id": 9,
+        "timestamp": "2025-09-15 10:25:29",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "6140de0f35811a1f34b54c323339ddee579f7a2debd8b27dd3b27c5ea19f179f"
+    },
+    {
+        "id": 10,
+        "timestamp": "2025-10-01 09:20:33",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "e97be3de174eca5010ad4247d181624029f984b74684742ed38b1d4af5bdd0a9"
+    },
+    {
+        "id": 11,
+        "timestamp": "2025-10-01 09:37:31",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "a76c399a9ce15ba77353a6f4228ce6d4a1e5fa0ad25be9465ae6287641600d2d"
+    },
+    {
+        "id": 12,
+        "timestamp": "2025-10-01 10:20:44",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "059e43c5e161ccfc5f06a6eb160940f8d1a0f2bfca2deaed218d5bcdcb647bc0"
+    },
+    {
+        "id": 13,
+        "timestamp": "2025-10-01 10:23:35",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "44ccaa07267c7ad00e6fb276463ad8fe88ff1eff82bd9899a5185f5fcdaa8f59"
+    },
+    {
+        "id": 14,
+        "timestamp": "2025-10-01 14:42:47",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "cb790680a0c07a503c2bf4dbda3fe7a88ca46dcb169840175756ea1e155995f5"
+    },
+    {
+        "id": 15,
+        "timestamp": "2025-10-01 15:59:57",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "b1f3794a2f20f96cb9ce241037340bdcd5d3b172f502f26fbe732f5e462f39a1"
+    },
+    {
+        "id": 16,
+        "timestamp": "2025-10-01 17:30:28",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "5bb0df3f2e8ffede5bbe47374441f63905aa5be169c6708845530214ad364226"
+    },
+    {
+        "id": 17,
+        "timestamp": "2025-10-01 19:22:22",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "1c3f46bdc9189ced67b6ca5f69c4f2c09ec93e6ec2e4f49e3120194f85ec2e0f"
+    },
+    {
+        "id": 18,
+        "timestamp": "2025-10-01 20:44:05",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "d15ef518788d9f0b66fd5d29df47a899c8dbd261c4c16ffdf987e9ca61e6023a"
+    },
+    {
+        "id": 19,
+        "timestamp": "2025-10-01 21:53:40",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "2ed991699252b37dbf78aa75ef228fa95cfdee0acfbfc154496aa06da064828f"
+    },
+    {
+        "id": 20,
+        "timestamp": "2025-10-02 10:40:41",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "c5598cfa16bfa98162ca30b555f380446b8387e18deb41a0181293f263fc5ec7"
+    },
+    {
+        "id": 21,
+        "timestamp": "2025-10-02 10:42:07",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "d0579766391ec9d672934b08915b1995cf7015186d4ae0293ee50b5792867742"
+    },
+    {
+        "id": 22,
+        "timestamp": "2025-10-02 14:25:59",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "615930b65c16b689d200156ef32efe70a4145e1a6de5cd5b7ed51ce0dede150c"
+    },
+    {
+        "id": 23,
+        "timestamp": "2025-10-02 16:26:20",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "0868c4e16be5c6602316977f85361da4be2266522e899dee3d0bfc5e1f56634b"
+    },
+    {
+        "id": 24,
+        "timestamp": "2025-10-02 18:14:12",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "0295a200bdd1690e5d3713895900669ea816f0dcf1e8f7df01620da2889f8ab0"
+    },
+    {
+        "id": 25,
+        "timestamp": "2025-10-02 20:03:55",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "894fdbc3c02f5435b56e92662ba989d761d3335b7baebc279584c6b2e2ba6654"
+    },
+    {
+        "id": 26,
+        "timestamp": "2025-10-03 06:43:15",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "7f2f6d40c79331beeb06fb8a792470227cda73a07868f3e31f1c91c296a7e364"
+    },
+    {
+        "id": 27,
+        "timestamp": "2025-10-03 08:31:39",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "ec4baa6e21b0f2235fdf75597d6715194c05448c1d163e80e933281feebbc107"
+    },
+    {
+        "id": 28,
+        "timestamp": "2025-10-03 08:36:28",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "abb9f4afb2fa6aecf58dd23fb1ad7d92d1500a59706ec872a3079de9aa7edd1f"
+    },
+    {
+        "id": 29,
+        "timestamp": "2025-10-03 08:40:53",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "886c909433abd17eaf41fa65602b0a77bb60cbeb37df503ca6b5dd71b1ca51d3"
+    },
+    {
+        "id": 30,
+        "timestamp": "2025-10-03 08:41:35",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "3e55fbec19abc4a2865cc784ec9ba05612f5c8021ae75c6e55774be6975a5ac2"
+    },
+    {
+        "id": 31,
+        "timestamp": "2025-10-03 08:42:23",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "5f5ccf86babe380f0f7478df76ec133b742ced5aee69c41f4636be3efdbfb8a6"
+    },
+    {
+        "id": 32,
+        "timestamp": "2025-10-03 08:43:03",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "be586a34cfab0bccbd0b314726f72146627fd359c6bf4473f85571c2cfcb3586"
+    },
+    {
+        "id": 33,
+        "timestamp": "2025-10-03 08:43:36",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "bbd3a5ab25daae863c3d847a46b0ed0b9dcd98f90101b64ed5db403855c08154"
+    },
+    {
+        "id": 34,
+        "timestamp": "2025-10-03 08:53:14",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "e137bd36e384e36d08c00931e6a0d55af5ddafd772959d052a173a90f43b18e9"
+    },
+    {
+        "id": 35,
+        "timestamp": "2025-10-03 08:55:54",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "092f39721f65080969e757c15e8619076f3c58b8c1083972e7555bdd6fd5ac99"
+    },
+    {
+        "id": 36,
+        "timestamp": "2025-10-03 09:23:43",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "62b79fc0dfd1d651fe8e1cb025df66a455ba8cabdefa314e8ed7188672c9cb68"
+    },
+    {
+        "id": 37,
+        "timestamp": "2025-10-03 09:24:52",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "5fe4d935db8de1de27966e7bcec0043c127c76dd6541f5b03e9d9bbba450a83e"
+    },
+    {
+        "id": 38,
+        "timestamp": "2025-10-03 09:26:12",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "de1ecff391f9f0d2a7b7c6eac6ef270b1ecfd46d0a7644da71c3b2be2529a434"
+    },
+    {
+        "id": 39,
+        "timestamp": "2025-10-03 09:31:36",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "7a71705613ec6afce6b5876e5b2f6e5c8ae5d77c8836090ad819c8bbf94b3b4b"
+    },
+    {
+        "id": 40,
+        "timestamp": "2025-10-03 09:57:37",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "b18e900484eb78e68027aeee206a56b3b40798be0e342f7dbff70e00324968ee"
+    },
+    {
+        "id": 41,
+        "timestamp": "2025-10-03 09:59:42",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "317814027ae6ae363da0cecf87115c1c366bf9a6c372a35b3906b546cc937a5e"
+    },
+    {
+        "id": 42,
+        "timestamp": "2025-10-03 10:06:54",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "5c61a09b493d2191f25610b06ed32b0c92ec92d888bf89246f6a7584c9b7ccc0"
+    },
+    {
+        "id": 43,
+        "timestamp": "2025-10-03 11:06:01",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "72b5d1bf92baae580031b6a3107fbb0f372254d53ebf44790a261f87449c9e77"
+    },
+    {
+        "id": 44,
+        "timestamp": "2025-10-03 12:33:07",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "ff20141f2a83d80f9aee185e3671273b9ead30ae110fb57e2e21ad22b9511c69"
+    },
+    {
+        "id": 45,
+        "timestamp": "2025-10-03 13:09:34",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "42f65286f515976c195b7c00ed92e45d486b8f37dd18c1049ebb2c54a207246f"
+    },
+    {
+        "id": 46,
+        "timestamp": "2025-10-03 13:12:28",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "2c532b5624a409a811a6c5978f587c855245241377d7efae3f56d634e6a97fbc"
+    },
+    {
+        "id": 47,
+        "timestamp": "2025-10-03 13:23:45",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "91d869b757191902c43f422f45f4bea316ac4030d8efceecfdcd907e9c039306"
+    },
+    {
+        "id": 48,
+        "timestamp": "2025-10-03 14:56:10",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "f8b5a52e33cbd8d7f4619ace32bb2f5a270331e179901f0d424ff0fc4de8725e"
+    },
+    {
+        "id": 49,
+        "timestamp": "2025-10-03 15:00:24",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "863c468644c9fec942220d4af7f1b0841e5e199cd0f52293b2e2d90ba70a221b"
+    },
+    {
+        "id": 50,
+        "timestamp": "2025-10-03 15:23:29",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "4f932cf498a7ef8df416209cf32065638e47ce3cb13fd32b28b2cbd863c785db"
+    },
+    {
+        "id": 51,
+        "timestamp": "2025-10-03 15:35:47",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "a6d8d87958363c308d8f2e10576f4f0afb6e56647449c9f24416e42f89ba29e5"
+    },
+    {
+        "id": 52,
+        "timestamp": "2025-10-03 15:38:09",
+        "operacao": "sistema_iniciado",
+        "descricao": "Sistema financeiro iniciado por JOÃO PEDRO ALVES MATHEUS",
+        "usuario": "JOÃO PEDRO ALVES MATHEUS",
+        "dados_adicionais": {
+            "usuario": "JOÃO PEDRO ALVES MATHEUS"
+        },
+        "hash_integridade": "1c26e989533c2e5e3615cd37a2a0f203759d1193d596ec3e77245951d77271d2"
+    }
+]

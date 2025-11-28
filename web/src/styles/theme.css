@@ -1,0 +1,744 @@
+:root {
+  --bg: #f7f7f7;
+  --text: #222;
+  --muted: #666;
+  --card-bg: #ffffff;
+  --primary: #2b59c3;
+  --sidebar-bg: #efefef;
+  --border: #ddd;
+}
+body.dark {
+  --bg: #2d2d2d;
+  --text: #fff;
+  --muted: #bbb;
+  --card-bg: #3c3c3c;
+  --primary: #6495ed;
+  --sidebar-bg: #232323;
+  --border: #444;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+.layout { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 260px; background: var(--sidebar-bg); border-right: 1px solid var(--border);
+  display: flex; flex-direction: column; padding: 16px;
+}
+.brand {
+  font-weight: 700; color: var(--primary); font-size: 20px; text-align: center; margin-bottom: 14px;
+}
+.menu { display: flex; flex-direction: column; gap: 8px; }
+.menu a, .menu button {
+  padding: 10px 12px; border: 1px solid var(--border); background: transparent; color: var(--text); border-radius: 6px; cursor: pointer; text-align: left;
+}
+.menu a.active, .menu a:hover { background: var(--card-bg); border-color: var(--primary); }
+.menu button:disabled { opacity: 0.6; cursor: not-allowed; }
+.sidebar-footer { margin-top: auto; }
+.logout {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--border); background: #d9534f; color: #fff; border-radius: 6px; cursor: pointer;
+}
+.content { flex: 1; display: flex; flex-direction: column; }
+.header {
+  display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; border-bottom: 1px solid var(--border); background: var(--card-bg);
+}
+.header .status { color: var(--muted); }
+.header button {
+  padding: 8px 12px; border: 1px solid var(--border); background: transparent; color: var(--text); border-radius: 6px; cursor: pointer;
+}
+.content-inner { padding: 18px; }
+.dashboard .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+.card-title { color: var(--muted); font-size: 14px; }
+.card-value { font-size: 28px; font-weight: 700; }
+.login-container { display: grid; place-items: center; min-height: 100vh; }
+.login-card { width: 360px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 20px; }
+.login-card .title { margin: 0 0 12px; color: var(--primary); }
+.login-card form { display: flex; flex-direction: column; gap: 8px; }
+/* Inputs com tamanho consistente */
+.login-card input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* Campo de senha com ícone embutido, sem alterar o tamanho */
+.password-field {
+  position: relative;
+}
+.password-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding-right: 40px; /* espaço para o ícone à direita */
+}
+
+/* Botão do olho sem fundo e sem borda, sobreposto ao input */
+.login-card .toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent !important;      /* força remover fundo azul */
+  background-color: transparent !important; /* por redundância */
+  border: none !important;
+  padding: 0;
+  line-height: 0;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+.login-card .toggle-password img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+/* Mantenha foco acessível sem fundo */
+.login-card .toggle-password:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.login-card input.password-row { display: flex; gap: 8px; align-items: center; }
+.password-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: stretch;
+}
+.password-row input {
+  /* Remover regra antiga equivocada (input.password-row) e usar container com ícone embutido */
+  .password-field {
+    position: relative;
+  }
+  .password-field input {
+    width: 100%;
+    padding-right: 40px; /* espaço para o ícone à direita */
+  }
+  .toggle-password {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent; /* sem fundo azul */
+    border: none;            /* sem borda de botão padrão */
+    padding: 0;
+    cursor: pointer;
+    line-height: 0;
+  }
+  .toggle-password img {
+    width: 20px;
+    height: 20px;
+  }
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.toggle-password img {
+  width: 20px;
+  height: 20px;
+}
+.login-card button { padding: 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--primary); color: #fff; cursor: pointer; }
+.login-card .error { color: #d9534f; font-size: 14px; }
+.theme-toggle { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+.brand img { max-width: 160px; height: auto; display: block; margin: 0 auto 14px; }
+.login-card .logo { max-width: 180px; height: auto; display: block; margin: 0 auto 12px; }
+/* Lista de alunos */
+.alunos-list .list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.alunos-list .actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.alunos-list .search-input {
+  width: 280px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+/* Lista de alunos */
+.alunos-list .table-wrapper {
+  width: 100%;
+  margin: 0;
+}
+.alunos-list .table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.alunos-list table th,
+.alunos-list table td {
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+  text-align: center;
+}
+.alunos-list table thead th {
+  background: var(--surface);
+}
+.alunos-list .table-wrapper .btn.small {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+}
+.alunos-list .table-wrapper .btn.small:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+/* Form grid 3 colunas */
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 16px; /* espaço vertical maior entre linhas */
+}
+.form-grid-3 .field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form-grid-3 .field input,
+.form-grid-3 .field select {
+  width: 100%;
+  padding: 10px 12px; /* preencher bem a célula */
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.form-grid-3 .col-span-3 { grid-column: 1 / span 3; }
+.form-grid-3 .col-span-2 { grid-column: span 2; }
+.form-grid-3 .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+}
+.tabs button {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.tabs button.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.tabs button.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Ações do formulário */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+/* Grid de Contratos (3 colunas) */
+.contracts-list { display: grid; gap: 14px; margin-top: 16px; }
+.contract-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+.contract-header { font-weight: 600; margin-bottom: 8px; color: var(--muted); }
+.contract-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 16px;
+}
+.contract-grid label { display: flex; flex-direction: column; gap: 8px; }
+.contract-grid input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.contract-grid .col-span-2 { grid-column: span 2; }
+.contract-grid .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Empilhar campos na coluna 1 para a carga horária */
+.form-grid-3 .one-column-stack {
+  grid-column: 1 / 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 16px;
+}
+.form-grid-3 .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+/* Lista RH */
+.rh-list table { width: 100%; border-collapse: collapse; }
+.rh-list th, .rh-list td { border-bottom: 1px solid var(--border); padding: 8px; text-align: left; }
+.rh-list thead th { background: var(--surface); }
+/* Box de seção dentro do grid */
+.section-box {
+  padding: 6px 8px;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  background: transparent;
+}
+.section-title {
+  font-weight: 600;
+  color: var(--muted);
+}
+/* Lista de colaboradores (espelha alunos) */
+.colaboradores-list .list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.colaboradores-list .actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.colaboradores-list .search-input {
+  width: 280px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.colaboradores-list .table-wrapper {
+  width: 100%;
+  margin: 0;
+}
+.colaboradores-list .table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.colaboradores-list table th,
+.colaboradores-list table td {
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+  text-align: center;
+}
+.colaboradores-list table thead th {
+  background: var(--surface);
+}
+.colaboradores-list .table-wrapper .btn.small {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+}
+.colaboradores-list .table-wrapper .btn.small:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+/* Form grid 3 colunas */
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 16px; /* espaço vertical maior entre linhas */
+}
+.form-grid-3 .field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form-grid-3 .field input,
+.form-grid-3 .field select {
+  width: 100%;
+  padding: 10px 12px; /* preencher bem a célula */
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.form-grid-3 .col-span-3 { grid-column: 1 / span 3; }
+.form-grid-3 .col-span-2 { grid-column: span 2; }
+.form-grid-3 .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+}
+.tabs button {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.tabs button.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.tabs button.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Ações do formulário */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+/* Grid de Contratos (3 colunas) */
+.contracts-list { display: grid; gap: 14px; margin-top: 16px; }
+.contract-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+.contract-header { font-weight: 600; margin-bottom: 8px; color: var(--muted); }
+.contract-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 16px;
+}
+.contract-grid label { display: flex; flex-direction: column; gap: 8px; }
+.contract-grid input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.contract-grid .col-span-2 { grid-column: span 2; }
+.contract-grid .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Empilhar campos na coluna 1 para a carga horária */
+.form-grid-3 .one-column-stack {
+  grid-column: 1 / 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 16px;
+}
+.form-grid-3 .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+/* Lista RH */
+.rh-list table { width: 100%; border-collapse: collapse; }
+.rh-list th, .rh-list td { border-bottom: 1px solid var(--border); padding: 8px; text-align: left; }
+.rh-list thead th { background: var(--surface); }
+/* Box de seção dentro do grid */
+.section-box {
+  padding: 6px 8px;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  background: transparent;
+}
+.section-title {
+  font-weight: 600;
+  color: var(--muted);
+}
+/* Lista de turmas (espelha colaboradores) */
+.turmas-list .list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.turmas-list .actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.turmas-list .search-input {
+  width: 280px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.reunioes-list .list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.reunioes-list .actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.reunioes-list .search-input {
+  width: 280px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.reunioes-list .table-wrapper {
+  width: 100%;
+  margin: 0;
+}
+.reunioes-list .list-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.reunioes-list .list-table th,
+.reunioes-list .list-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+  text-align: center;
+}
+.reunioes-list .list-table thead th {
+  background: var(--surface);
+}
+.reunioes-list .table-wrapper .btn.small {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+}
+.reunioes-list .table-wrapper .btn.small:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+/* Processos: igual ao padrão de Reuniões */
+.processos-list .search-input {
+  width: 280px;
+  padding: 8px 10px; /* garante mesma altura */
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+/* Form grid 3 colunas */
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 16px; /* espaço vertical maior entre linhas */
+}
+.form-grid-3 .field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form-grid-3 .field input,
+.form-grid-3 .field select {
+  width: 100%;
+  padding: 10px 12px; /* preencher bem a célula */
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.form-grid-3 .col-span-3 { grid-column: 1 / span 3; }
+.form-grid-3 .col-span-2 { grid-column: span 2; }
+.form-grid-3 .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+}
+.tabs button {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.tabs button.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.tabs button.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Ações do formulário */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+/* Grid de Contratos (3 colunas) */
+.contracts-list { display: grid; gap: 14px; margin-top: 16px; }
+.contract-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+.contract-header { font-weight: 600; margin-bottom: 8px; color: var(--muted); }
+.contract-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 16px;
+}
+.contract-grid label { display: flex; flex-direction: column; gap: 8px; }
+.contract-grid input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.contract-grid .col-span-2 { grid-column: span 2; }
+.contract-grid .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Empilhar campos na coluna 1 para a carga horária */
+.form-grid-3 .one-column-stack {
+  grid-column: 1 / 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 16px;
+}
+.form-grid-3 .spacer {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+/* Lista RH */
+.rh-list table { width: 100%; border-collapse: collapse; }
+.rh-list th, .rh-list td { border-bottom: 1px solid var(--border); padding: 8px; text-align: left; }
+.rh-list thead th { background: var(--surface); }
+/* Box de seção dentro do grid */
+.section-box {
+  padding: 6px 8px;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  background: transparent;
+}
+.section-title {
+  font-weight: 600;
+  color: var(--muted);
+}
+/* Lista de contratos no aluno */
+.aluno-form .list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.aluno-form .actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.aluno-form .table-wrapper {
+  width: 100%;
+  margin: 0;
+}
+.aluno-form .list-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.aluno-form .list-table th,
+.aluno-form .list-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+  text-align: left;
+}
+.aluno-form .list-table thead th {
+  background: var(--surface);
+}
+.aluno-form .table-wrapper .btn.small {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+}
+.aluno-form .table-wrapper .btn.small:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+/* Centraliza os botões nas células de ações das tabelas */
+.list-table td.actions {
+  text-align: center;
+}
+.list-table td.actions .small,
+.list-table td.actions button,
+.list-table td.actions a {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 6px;
+}
+/* Opcional: garante que o cabeçalho "Ações" também esteja centralizado */
+.list-table th:last-child {
+  text-align: center;
+}
+.aluno-form .table-wrapper .btn.small:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}

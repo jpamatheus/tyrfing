@@ -1,0 +1,9 @@
+=== Diagnóstico FinanceiroPanel ===
+Controles: hist_notebook=True, list_historico=True, list_ferias=True
+Colaboradores carregados: 5
+Percentual de férias: 0.3333
+configuracoes.json existe: True
+ferias.json existe: True
+historico_pagamentos.json existe: True
+Registros de férias: 69
+Anos no histórico: 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025

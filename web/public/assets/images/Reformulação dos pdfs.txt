@@ -1,0 +1,93 @@
+Reescreva o arquivo para que eu coloque completamente por cima do atual para corrigir apenas as informações que eu solicitar abaixo:
+- Todos os arquivos PDF devem seguir a mesma estrutura ABNT de Documentos
+- Apenas para o PDF Extrato, o background será Extrato.jpg, e para PDF Boleto, o background será BoletoAluno.jpg, os outros usarão Huargos-fundo.jpg
+- Sempre ao final de todos os arquivos, exceto Boleto, deve ter "Belém, data por extenso", e campo de assinatura do lider
+- No arquivo Contrato e no arquivo Rescisão, deve ter assinatura do aluno
+- Apenas no arquivo Contrato, a data que deve ser usada é a Data do Contrato
+- Sempre que eu falar campo de assinatura do Lider é: Nome completo, Função-Matricula
+- Sempre que eu falar campo de assinatura do aluno é: Nome completo, Matricula
+
+Para os layouts:
+- Contrato: crie um ambiente de 3 colunas tendo como título "Contrato de Prestação de Serviços e Vinculação ao Grupo Huargos" (negrito)
+1. Matrícula, Nome (ocupando colunas 2 e 3)
+2. CPF, RG, Órgão Expedidor
+3. Nacionalidade, Estado Civil, Profissão
+4. Endereço completo (logradouro, numero (se houver), complemento (se houver), cep, bairro, cidade/uf) (ocupando as 3 colunas)
+5. Texto do contrato que está em Configurações
+obs.: lembrar se substituir os Placeholders: {contrato} = Contrato, {valorContrato} = Valor da Mensalidade, {valorDesconto} = Desconto
+6. Data do contrato (por extenso)
+7. Campos de assinatura para o líder e para o aluno lateralizadas
+
+- Extrato: Crie uma estrutura ABNS paisagem com o título "Extrato Financeiro" (negrito)
+1. Matrícula, Nome (ocupando colunas 2 e 3)
+2. Contrato, Inicio (Data do contrato), Término (12 meses do Inicio)
+3. Tabela com as colunas
+3.1. Parcela (1 a 12)
+3.2. Vencimento ("dd/mm/aaaa")
+3.3. Pagamento  ("dd/mm/aaaa")
+3.4. Dias (diferença de dias do pagamento para o vencimento)
+3.5. Contrato (R$, valor da mensalidade)
+3.6. Desconto (R$)
+3.7. Multa (R$, 2% da mensalidade)
+3.8. Juros (R$, 2% a.m.)
+3.9. Atualizado (R$, valor considera o valor atualizado, ou se pago, informar "PAGO")
+Passada a tabela, pular o equivalente a 1 linha
+4. Contrato Anual (soma das 12 mensalidades)
+5. Débito Atual (soma dos valores constantes em Atualizado, ou seja, excluir "PAGO")
+Pular 2 linha
+6. Campo de assinatura do Líder
+
+- Boletim: usando as regras normas da ABNT com o título "Boletim Anual" (negrito)
+1. Matrícula, Nome (ocupando colunas 2 e 3)
+2. Contrato, Turma, Horário (Inicio - Término)
+3. Tabela com as Matérias a Nota, Presença e a Situação
+Terminada a tabela, pule 2 linhas
+4. Se aparecer reprovado em alguma das matérias (verifique as palavras que necessitam ser modificadas de acordo com o sexo do aluno): "Informamos que o aluno não atingiu os requisitos mínimos de participação e desempenho definidos pelo Regulamento Interno do Grupo Huargos, seja por faltas excessivas, descumprimento de atividades, ausência injustificada ou desempenho insuficiente nas avaliações internas. A reprovação exige que o aluno regularize sua situação antes de progredir para o próximo nível. Será necessário agendar reunião com a Direção para orientações, revisão das condutas e definição dos próximos passos. O Grupo Huargos mantém seu compromisso com o desenvolvimento integral dos membros e coloca-se à disposição para auxiliar na reestruturação do aluno.". Caso tenha sido aprovado: "Comunicamos que o aluno demonstrou comprometimento, disciplina e participação satisfatória nas atividades do Grupo Huargos, cumprindo os requisitos estabelecidos no Regulamento Interno. Sua dedicação ao desenvolvimento físico, psicológico e filosófico refletiu diretamente no resultado positivo deste período. O Grupo Huargos reconhece seu avanço e reforça sua importância dentro da estrutura organizacional. Continue mantendo o mesmo empenho para evolução contínua."
+Pule 2 linhas
+5. Campo de assinatura do Líder
+6. No canto inferior direito: Atualizado em (data atual: "dd/mm/aaaa hh:mm:ss")
+
+- Certidão (Positiva/Negativa de débito): usando as regras ABNT com título dependendo se há ou não débito "Certidão Positiva/Negativa de Débitos" (negrito)
+1. Matrícula, Nome (ocupando colunas 2 e 3)
+2. Contrato, Turma, Período ("data do contrato" - "12 meses depois")
+3. Valor Mensalidade, Desconto, Valor total (Mensalidade - Desconto)
+4. Tabela com os seguintes campos:
+4.1. Referência (1º Mês, 2º Mês ... 12º Mês)
+4.2. Vencimento ("dd/mm/aaaa")
+4.3. Pagamento ("dd/mm/aaaa")
+4.4. Débito (Se pago, R$0,00, senão, valor atualizado com juros e multa)
+Depois da tabela, pular 1 linha
+5. Total da Dívida (soma os débitos)
+Pula 1 linha
+6. Dependendo se houver ou não débitos, a mensagem abaixo, lembre de verificar os termos que variam com o sexo
+6.1. Se houver:
+"Certifico, para os devidos fins, que após consulta aos registros financeiros e administrativos do 'Grupo Huargos – Organização de Desenvolvimento' (negrito), o aluno 'nome do aluno' 'POSSUI débitos pendentes' (negrito) junto à instituição.
+(pula 1 linha)
+Os valores em aberto deverão ser regularizados conforme as disposições contratuais e as normas previstas no Regulamento Interno, permanecendo o aluno sujeito às consequências administrativas previstas enquanto perdurar a inadimplência.
+(pula 1 linha)
+Esta certidão é emitida a pedido do interessado, refletindo sua situação financeira e administrativa na presente data.
+6.2. Se não houver:
+"Certifico, para os devidos fins, que após consulta aos registros financeiros e administrativos do 'Grupo Huargos – Organização de Desenvolvimento'(negrito), o aluno 'nome do aluno' 'NÃO POSSUI débitos pendentes' (negrito), financeiros ou administrativos, referentes a mensalidades, multas, penalidades ou quaisquer valores previstos em contrato ou no Regulamento Interno.
+(pula 1 linha)
+Esta certidão é emitida a pedido do interessado e comprova sua plena regularidade junto ao Grupo na presente data."
+7. Data atual (por extenso)
+8. Campo de assinatura do lider
+
+- Rescisão: usando as regras ABNT com o título "Rescisão de Contrato" (negrito)
+1. Matrícula, Nome (ocupando colunas 2 e 3)
+2. Contrato, Turma, Período ("data do contrato" - "12 meses depois")
+3. Valor Mensalidade, Desconto, Valor total (Mensalidade - Desconto)
+4. Tabela com os seguintes campos:
+4.1. Referência (1º Mês, 2º Mês ... 12º Mês)
+4.2. Vencimento ("dd/mm/aaaa")
+4.3. Pagamento ("dd/mm/aaaa")
+4.4. Débito (Se pago, R$0,00, senão, valor atualizado com juros e multa)
+Depois da tabela, pular 1 linha
+obs.: lembre-se de observar os termos com mudança de ger
+5. "O presente aluno pretende encerrar seu contrato ainda com meses pendentes, tanto de pagamento quanto de utilização de seu direito, desta forma fica acordado que deverá pagar o valor informado acima, já que ainda faltam 'numero de parcelas não pagas' parcelas a serem pagas, acordadas em contrato, sendo assim, o valor informado consiste em 10% da soma de todas as parcelas mensais não pagas, totalizando o valor de 'soma das parcelas' (R$)."
+Pula 1 linha
+6. Data atual por extenso
+7. campos de assinatura para o lider e para o aluno, lateralizadas
+
+- Boleto: deve gerar informações que eu possa mover dentro do código, da mesma forma que fica nas custas dentro de processo
+- O pdf Boleto deve gerar os 12 meses da lista pagamento

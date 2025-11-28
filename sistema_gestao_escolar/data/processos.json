@@ -1,0 +1,379 @@
+[
+  {
+    "numero": "0055732-01.2014.102.0001",
+    "pasta": "C:\\Users\\Administrador\\Huargos\\Grupo\\Apoio\\Jurídico\\Processos\\0055732-01.2014.102.0001",
+    "apenso": null,
+    "documento_prevento": null,
+    "autores": [
+      "Grupo Enucius"
+    ],
+    "procuradores_autores": [],
+    "reus": [
+      "Camila Maria Costa Menezes",
+      "Daniel Augusto Reis Margalho"
+    ],
+    "procuradores_reus": [],
+    "setor_julgador": "Edax",
+    "julgador": "JOÃO PEDRO ALVES MATHEUS",
+    "classe": "Procedimento Comum",
+    "prioridade": false,
+    "assunto": "DESRESPEITO",
+    "data_inicio": "11/06/2014",
+    "data_transito_julgado": "18/10/2025",
+    "valor_causa": 545.6,
+    "custas": [
+      {
+        "pagador": "Grupo Enucius",
+        "tipo": "Inicial",
+        "valor": 54.56,
+        "vencimento": "11/06/2014",
+        "pago": true,
+        "data_pagamento": "11/06/2014"
+      }
+    ],
+    "documentos": [
+      {
+        "numero": "2014.16192-15",
+        "protocolo_por": "Autor",
+        "assunto": "Inicial",
+        "data_protocolo": "11/06/2014"
+      },
+      {
+        "numero": "2014.70498-60",
+        "protocolo_por": "Sistema",
+        "assunto": "Custas",
+        "data_protocolo": "11/06/2014"
+      },
+      {
+        "numero": "2014.16092-14",
+        "protocolo_por": "Juízo",
+        "assunto": "Decisão Interlocutória",
+        "data_protocolo": "12/06/2014"
+      },
+      {
+        "numero": "2014.32353-37",
+        "protocolo_por": "Juízo",
+        "assunto": "Citação",
+        "data_protocolo": "12/06/2014"
+      },
+      {
+        "numero": "2014.16185-15",
+        "protocolo_por": "Juízo",
+        "assunto": "Certidão",
+        "data_protocolo": "16/06/2014"
+      },
+      {
+        "numero": "2014.16172-15",
+        "protocolo_por": "Juízo",
+        "assunto": "Audiência",
+        "data_protocolo": "21/06/2014"
+      },
+      {
+        "numero": "2018.16132-14",
+        "protocolo_por": "Juízo",
+        "assunto": "Decisão Interlocutória",
+        "data_protocolo": "19/11/2018"
+      },
+      {
+        "numero": "2025.71561-69",
+        "protocolo_por": "Juízo",
+        "assunto": "Arquivamento",
+        "data_protocolo": "15/10/2025"
+      },
+      {
+        "numero": "2025.30137-46",
+        "protocolo_por": "Juízo",
+        "assunto": "Citação",
+        "data_protocolo": "30/10/2025"
+      }
+    ],
+    "audiencias": [
+      {
+        "processo_numero": "0055732-01.2014.102.0001",
+        "documento_numero": "2014.16172-15",
+        "documento_tipo": "Citação",
+        "data_hora": "21/06/2014 14:30",
+        "status": "Realizada",
+        "data_realizacao": "12/06/2014 13:26",
+        "data_cancelamento": ""
+      }
+    ],
+    "tramitacoes": [
+      {
+        "origem": "Edax",
+        "destino": "Edax",
+        "informacao": "Cadastro inicial e tramitação ao setor julgador.",
+        "data_envio": "11/06/2014 00:33",
+        "data_recebimento": "11/06/2014 02:19",
+        "quem_tramitou": "JOÃO PEDRO ALVES MATHEUS",
+        "quem_recebeu": "JOÃO PEDRO ALVES MATHEUS"
+      },
+      {
+        "origem": "Edax",
+        "destino": "Arquivo",
+        "informacao": "Arquivamento definitivo tardio",
+        "data_envio": "15/10/2025 18:38",
+        "data_recebimento": "15/10/2025 20:31",
+        "quem_tramitou": "JOÃO PEDRO ALVES MATHEUS",
+        "quem_recebeu": "JOÃO PEDRO ALVES MATHEUS"
+      }
+    ]
+  },
+  {
+    "numero": "0035627-01.2018.103.0001",
+    "pasta": "C:\\Users\\Administrador\\Huargos\\Grupo\\Apoio\\Jurídico\\Processos\\0035627-01.2018.103.0001",
+    "setor_julgador": "Ordo Draconum",
+    "julgador": "DANIEL AUGUSTO REIS MARGALHO",
+    "classe": "Procedimento Comum",
+    "prioridade": false,
+    "assunto": "COMPORTAMENTO NEGATIVO",
+    "data_inicio": "22/11/2018",
+    "data_transito_julgado": "06/10/2025",
+    "valor_causa": 545.6,
+    "autores": [
+      "GRUPO HUARGOS"
+    ],
+    "procuradores_autores": [
+      "JOÃO PEDRO ALVES MATHEUS"
+    ],
+    "reus": [
+      "LUCAS CRUZ FILGUEIRA"
+    ],
+    "procuradores_reus": [],
+    "apenso": null,
+    "documento_prevento": null,
+    "observacao": "",
+    "custas": [
+      {
+        "pagador": "GRUPO HUARGOS",
+        "tipo": "Inicial",
+        "valor": 54.56,
+        "vencimento": "07/12/2018",
+        "pago": true,
+        "data_pagamento": "22/11/2018"
+      }
+    ],
+    "documentos": [
+      {
+        "numero": "2018.16017-12",
+        "protocolo_por": "Autor",
+        "assunto": "Inicial",
+        "data_protocolo": "21/11/2018"
+      },
+      {
+        "numero": "2018.77713-20",
+        "protocolo_por": "Sistema",
+        "assunto": "Custas",
+        "data_protocolo": "21/11/2018"
+      },
+      {
+        "numero": "2018.16232-16",
+        "protocolo_por": "Terceiro",
+        "assunto": "Petição Avulsa",
+        "data_protocolo": "22/11/2018"
+      },
+      {
+        "numero": "2018.16242-16",
+        "protocolo_por": "Juízo",
+        "assunto": "Decisão Interlocutória",
+        "data_protocolo": "22/11/2018"
+      },
+      {
+        "numero": "2018.16227-16",
+        "protocolo_por": "Juízo",
+        "assunto": "Decisão Interlocutória",
+        "data_protocolo": "22/11/2018"
+      },
+      {
+        "numero": "2018.16237-16",
+        "protocolo_por": "Juízo",
+        "assunto": "Citação",
+        "data_protocolo": "22/11/2018"
+      },
+      {
+        "numero": "2018.16222-16",
+        "protocolo_por": "Juízo",
+        "assunto": "Certidão",
+        "data_protocolo": "23/11/2018"
+      },
+      {
+        "numero": "2018.16217-16",
+        "protocolo_por": "Juízo",
+        "assunto": "Audiência",
+        "data_protocolo": "02/12/2018"
+      },
+      {
+        "numero": "2019.1707-4",
+        "protocolo_por": "Juízo",
+        "assunto": "Decisão Interlocutória",
+        "data_protocolo": "21//01/2019"
+      },
+      {
+        "numero": "2019.1632-3",
+        "protocolo_por": "Juízo",
+        "assunto": "Sentença",
+        "data_protocolo": "28//01/2019"
+      },
+      {
+        "numero": "2019.1587-2",
+        "protocolo_por": "Juízo",
+        "assunto": "Decisão Interlocutória",
+        "data_protocolo": "28/01/2019"
+      },
+      {
+        "numero": "2019.11672-6",
+        "protocolo_por": "Autor",
+        "assunto": "Petição Avulsa",
+        "data_protocolo": "13/03/2019"
+      },
+      {
+        "numero": "2019.19767-5",
+        "protocolo_por": "Autor",
+        "assunto": "Petição Avulsa",
+        "data_protocolo": "11/06/2019"
+      }
+    ],
+    "audiencias": [
+      {
+        "processo_numero": "0035627-01.2018.103.0001",
+        "documento_numero": "2018.16237-16",
+        "documento_tipo": "Citação",
+        "data_hora": "02/12/2018 14:00",
+        "status": "Realizada",
+        "data_realizacao": "02/12/2018 14:00",
+        "data_cancelamento": ""
+      }
+    ],
+    "tramitacoes": [
+      {
+        "origem": "Edax",
+        "destino": "Ordo Draconum",
+        "informacao": "Cadastro inicial e tramitação ao setor julgador.",
+        "data_envio": "22/11/2018 18:35",
+        "data_recebimento": "22/11/2018 18:36",
+        "quem_tramitou": "JOÃO PEDRO ALVES MATHEUS",
+        "quem_recebeu": "DANIEL AUGUSTO REIS MARGALHO"
+      },
+      {
+        "origem": "Ordo Draconum",
+        "destino": "Edax",
+        "informacao": "Para conclusão de sentença",
+        "data_envio": "02/12/2018 12:35",
+        "data_recebimento": "02/12/2018 12:59",
+        "quem_tramitou": "DANIEL AUGUSTO REIS MARGALHO",
+        "quem_recebeu": "JOÃO PEDRO ALVES MATHEUS"
+      },
+      {
+        "origem": "Edax",
+        "destino": "Arquivo",
+        "informacao": "Para arquivamento",
+        "data_envio": "28/01/2019 13:35",
+        "data_recebimento": "28/01/2019 13:35",
+        "quem_tramitou": "JOÃO PEDRO ALVES MATHEUS",
+        "quem_recebeu": "JOÃO PEDRO ALVES MATHEUS"
+      },
+      {
+        "origem": "Arquivo",
+        "destino": "Zerotes",
+        "informacao": "Para análise do pedido de desarquivamento",
+        "data_envio": "13/03/2019 : 13:47",
+        "data_recebimento": "06/10/2025 13:49",
+        "quem_tramitou": "JOÃO PEDRO ALVES MATHEUS",
+        "quem_recebeu": "WILLYAN DOUGLAS PEREIRA BURNETT"
+      },
+      {
+        "origem": "Zerotes",
+        "destino": "Arquivo",
+        "informacao": "Retorno para arquivamento permanente",
+        "data_envio": "06/10/2025 13:49",
+        "data_recebimento": "06/10/2025 13:51",
+        "quem_tramitou": "WILLYAN DOUGLAS PEREIRA BURNETT",
+        "quem_recebeu": "JOÃO PEDRO ALVES MATHEUS"
+      }
+    ]
+  },
+  {
+    "numero": "0015577-02.2018.102.0001",
+    "pasta": "C:\\Users\\Administrador\\Huargos\\Grupo\\Apoio\\Jurídico\\Processos\\0015577-02.2018.102.0001",
+    "setor_julgador": "Edax",
+    "julgador": "JOÃO PEDRO ALVES MATHEUS",
+    "classe": "Procedimento Extraordinário",
+    "prioridade": false,
+    "assunto": "PROCESSO DE READAPTAÇÃO C/C PUNIÇÕES POR VIOLAÇÃO AO REGIMENTO INTERNO",
+    "data_inicio": "11/11/2018",
+    "data_transito_julgado": "18/12/2018",
+    "valor_causa": 545.6,
+    "autores": [
+      "WILLYAN DOUGLAS PEREIRA BURNETT"
+    ],
+    "procuradores_autores": [],
+    "reus": [
+      "DANIEL ALGUSTO REIS MARGALHO"
+    ],
+    "procuradores_reus": [],
+    "apenso": null,
+    "documento_prevento": null,
+    "observacao": "",
+    "custas": [
+      {
+        "pagador": "WILLYAN DOUGLAS PEREIRA BURNETT",
+        "tipo": "Inicial",
+        "valor": 54.56,
+        "vencimento": "26/11/2018",
+        "pago": true,
+        "data_pagamento": "26/11/2018"
+      }
+    ],
+    "documentos": [
+      {
+        "numero": "2018.09559-28",
+        "protocolo_por": "Juízo",
+        "assunto": "Citação",
+        "data_protocolo": "11/11/2018"
+      },
+      {
+        "numero": "2018.16157-15",
+        "protocolo_por": "Juízo",
+        "assunto": "Audiência",
+        "data_protocolo": "11/11/2018"
+      },
+      {
+        "numero": "2018.16122-14",
+        "protocolo_por": "Juízo",
+        "assunto": "Sentença",
+        "data_protocolo": "27/11/2018"
+     }
+    ],
+    "audiencias": [
+      {
+        "processo_numero": "0015577-02.2018.102.0001",
+        "documento_numero": "2018.09559-28",
+        "documento_tipo": "Citação",
+        "data_hora": "11/11/2018 14:00",
+        "status": "Realizada",
+        "data_realizacao": "11/11/2018 14:00",
+        "data_cancelamento": ""
+      }
+    ],
+    "tramitacoes": [
+      {
+        "origem": "Edax",
+        "destino": "Edax",
+        "informacao": "Cadastro inicial e tramitação ao setor julgador.",
+        "data_envio": "11/11/2018 15:02",
+        "data_recebimento": "11/11/2018 15:06",
+        "quem_tramitou": "JOÃO PEDRO ALVES MATHEUS",
+        "quem_recebeu": "JOÃO PEDRO ALVES MATHEUS"
+      },
+      {
+        "origem": "Edax",
+        "destino": "Arquivo",
+        "informacao": "Para arquivamento e guarda permanente",
+        "data_envio": "03/01/2019 15:00",
+        "data_recebimento": "03/01/2019 15:14",
+        "quem_tramitou": "JOÃO PEDRO ALVES MATHEUS",
+        "quem_recebeu": "JOÃO PEDRO ALVES MATHEUS"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+# Módulo de diálogos do sistema

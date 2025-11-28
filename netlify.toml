@@ -1,0 +1,11 @@
+[build]
+  publish = "web/dist"
+  command = "npm --prefix web run build"
+
+[dev]
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200

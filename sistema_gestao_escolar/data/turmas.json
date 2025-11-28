@@ -1,0 +1,59 @@
+[
+  {
+    "id_turma": "AZ20131",
+    "contrato": "Azul",
+    "nome": "AZ20131",
+    "mestre": "JOÃO PEDRO ALVES MATHEUS",
+    "max_alunos": 1,
+    "tempo_aula": "03:00",
+    "horario_inicio": "15:00",
+    "horario_termino": "18:00",
+    "alunos": [
+      "MAH0001"
+    ],
+    "data_criacao": "2025-09-04 10:01:15"
+  },
+  {
+    "id_turma": "AZ20151",
+    "contrato": "Azul",
+    "nome": "AZ20151",
+    "mestre": "JOÃO PEDRO ALVES MATHEUS",
+    "max_alunos": 2,
+    "tempo_aula": "03:00",
+    "horario_inicio": "15:00",
+    "horario_termino": "18:00",
+    "alunos": [
+      "MAH0002",
+      "MAH0003"
+    ],
+    "data_criacao": "2025-09-04 23:27:29"
+  },
+  {
+    "id_turma": "VD20161",
+    "contrato": "Verde",
+    "nome": "VD20161",
+    "mestre": "JOÃO PEDRO ALVES MATHEUS",
+    "max_alunos": 1,
+    "tempo_aula": "03:00",
+    "horario_inicio": "15:00",
+    "horario_termino": "18:00",
+    "alunos": [
+      "MAH0002"
+    ],
+    "data_criacao": "2025-09-04 23:27:57"
+  },
+  {
+    "id_turma": "AZ20181",
+    "contrato": "Azul",
+    "nome": "AZ20181",
+    "mestre": "JOÃO PEDRO ALVES MATHEUS",
+    "max_alunos": 1,
+    "tempo_aula": "03:00",
+    "horario_inicio": "15:00",
+    "horario_termino": "18:00",
+    "alunos": [
+      "MAH0004"
+    ],
+    "data_criacao": "2025-09-04 23:27:29"
+  }
+]

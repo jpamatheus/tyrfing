@@ -1,0 +1,142 @@
+{
+    "nome_instituicao": "Huargos",
+    "cnpj": "00.000.000/0000-00",
+    "telefone": "(91) 9 8419-3674",
+    "email": "grupohuargos@outlook.com",
+    "cep": "66630-420",
+    "logradouro": "Avenida Padre Bruno Sechi",
+    "numero": "25",
+    "complemento": "",
+    "bairro": "Parque Verde",
+    "cidade": "Belém",
+    "uf": "PA",
+    "lider_selecionado": "JOÃO PEDRO ALVES MATHEUS",
+    "endereco": "",
+    "salario_minimo": "880,00",
+    "carga_horaria_manha": {
+        "Segunda-feira": "04:00",
+        "Terça-feira": "04:00",
+        "Quarta-feira": "04:00",
+        "Quinta-feira": "04:00",
+        "Sexta-feira": "04:00",
+        "Sábado": "00:00",
+        "Domingo": "00:00"
+    },
+    "carga_horaria_tarde": {
+        "Segunda-feira": "04:00",
+        "Terça-feira": "04:00",
+        "Quarta-feira": "04:00",
+        "Quinta-feira": "04:00",
+        "Sexta-feira": "04:00",
+        "Sábado": "00:00",
+        "Domingo": "00:00"
+    },
+    "contratos": {
+        "azul": {
+            "percentual": "5,076142132",
+            "valor": "R$ 44,67",
+            "materia1": "Sutairo Henko Básico I",
+            "aulas1": 24,
+            "materia2": "",
+            "aulas2": 0,
+            "materia3": "",
+            "aulas3": 0
+        },
+        "verde": {
+            "percentual": "7,614213198",
+            "valor": "R$ 67,01",
+            "materia1": "Sutairo Henko Básico II",
+            "aulas1": 24,
+            "materia2": "",
+            "aulas2": 0,
+            "materia3": "",
+            "aulas3": 0
+        },
+        "amarelo": {
+            "percentual": "10,152284264",
+            "valor": "R$ 89,34",
+            "materia1": "Sutairo Henko Básico III",
+            "aulas1": 12,
+            "materia2": "Armas Básico I",
+            "aulas2": 12,
+            "materia3": "",
+            "aulas3": 0
+        },
+        "vermelho": {
+            "percentual": "12,690355330",
+            "valor": "R$ 111,68",
+            "materia1": "Sutairo Henko Básico VI",
+            "aulas1": 12,
+            "materia2": "Armas Básico II",
+            "aulas2": 12,
+            "materia3": "",
+            "aulas3": 0
+        },
+        "violeta": {
+            "percentual": "15,228426400",
+            "valor": "R$ 134,01",
+            "materia1": "Sutairo Henko Avançado I",
+            "aulas1": 12,
+            "materia2": "Armas Avançado I",
+            "aulas2": 12,
+            "materia3": "",
+            "aulas3": 0
+        },
+        "cinza": {
+            "percentual": "17,766497460",
+            "valor": "R$ 156,35",
+            "materia1": "Sutairo Henko Avançado II",
+            "aulas1": 8,
+            "materia2": "Armas Avançado II",
+            "aulas2": 8,
+            "materia3": "Estágio Supervisionado I",
+            "aulas3": 8
+        },
+        "preto": {
+            "percentual": "21,573604060",
+            "valor": "R$ 189,85",
+            "materia1": "Sutairo Henko Avançado III",
+            "aulas1": 8,
+            "materia2": "Armas Avançado III",
+            "aulas2": 8,
+            "materia3": "Estágio Supervisionado II",
+            "aulas3": 8
+        },
+        "branco": {
+            "percentual": "25,380710660",
+            "valor": "R$ 223,35",
+            "materia1": "",
+            "aulas1": 0,
+            "materia2": "",
+            "aulas2": 0,
+            "materia3": "",
+            "aulas3": 0
+        }
+    },
+    "salario_familia": "29,16",
+    "vale_transporte": "2,70",
+    "vale_alimentacao": "32,37",
+    "insalubridade": {
+        "leve": "10.00",
+        "medio": "20.00",
+        "grave": "40.00"
+    },
+    "periculosidade": {
+        "leve": "30.00",
+        "medio": "30.00",
+        "grave": "30.00"
+    },
+    "adicional_noturno": {
+        "percentual": "30.00"
+    },
+    "ferias": {
+        "percentual": "33,33"
+    },
+    "salario_por_cargo": [],
+    "salario_por_cargo_percentuais": {
+        "Líder": "350.00",
+        "Diretor": "300.00",
+        "Assistente de Diretoria": "150.00",
+        "Colaborador": "100.00"
+    }
+}

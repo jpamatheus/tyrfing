@@ -1,0 +1,488 @@
+2025-10-16 20:48:33,198 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-16 20:50:07,607 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-16 20:50:39,350 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-16 21:01:28,533 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-16 21:08:38,196 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-16 21:08:38,196 [DEBUG] UI: sizer principal criado
+2025-10-16 21:08:38,283 [DEBUG] UI: notebook criado
+2025-10-16 21:08:38,347 [DEBUG] UI: aba Histórico adicionada
+2025-10-16 21:08:38,384 [DEBUG] UI: aba Férias adicionada
+2025-10-16 21:09:52,559 [DEBUG] UI: férias inicializadas
+2025-10-16 21:09:52,560 [DEBUG] UI: histórico inicial atualizado
+2025-10-16 21:09:52,593 [DEBUG] UI: SetSizer/Layout finalizados
+2025-10-16 21:09:52,595 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-10-16 21:09:52,595 [INFO] Diagnóstico gerado
+2025-10-16 21:24:18,361 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-16 21:24:18,361 [DEBUG] UI: sizer principal criado
+2025-10-16 21:24:18,450 [DEBUG] UI: notebook criado
+2025-10-16 21:24:18,521 [DEBUG] UI: aba Histórico adicionada
+2025-10-16 21:24:18,565 [DEBUG] UI: aba Férias adicionada
+2025-10-16 21:24:18,591 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:18,603 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:18,855 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:18,866 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:19,081 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:19,092 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:19,329 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:19,341 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:19,576 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:19,589 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:19,846 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:19,861 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:20,135 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:20,148 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:20,376 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:20,388 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:20,640 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:20,653 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:20,929 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:20,940 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:21,193 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:21,207 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:21,436 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:21,452 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:21,731 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:21,743 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:22,012 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:22,025 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:22,291 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:22,302 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:22,554 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:22,566 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:22,871 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:22,890 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:23,166 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:23,180 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:23,457 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:23,469 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:23,731 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:23,745 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:24,097 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:24,112 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:24,401 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:24,414 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:24,650 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:24,664 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:24,848 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:24,863 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:25,039 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:25,055 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:25,235 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:25,264 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:25,484 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:25,499 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:25,685 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:25,701 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:25,914 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:25,929 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:26,132 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:26,147 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:26,325 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:26,339 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:26,524 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:26,540 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:26,772 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:26,788 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:26,990 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:27,005 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:27,203 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:27,216 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:27,397 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:27,412 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:27,608 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:27,623 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:27,823 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:27,837 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:28,020 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:28,034 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:28,233 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:28,247 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:28,434 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:28,451 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:28,670 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:28,701 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:28,985 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:29,012 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:29,216 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:29,231 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:29,415 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:29,429 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:29,616 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:29,631 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:29,832 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:29,850 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:30,075 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:30,090 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:30,329 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:30,346 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:30,569 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:30,584 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:30,869 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:30,907 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:31,168 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:31,187 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:31,436 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:31,453 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:31,698 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:31,717 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:31,965 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:31,982 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:32,213 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:32,229 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:32,491 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:32,510 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:32,821 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:32,845 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:33,270 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:33,296 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:33,892 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:33,989 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:34,396 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:34,412 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:34,685 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:34,705 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:34,930 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:34,947 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:35,174 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:35,189 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:35,405 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:35,423 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:35,643 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:35,660 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:35,882 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:35,900 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:36,123 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:36,143 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:36,589 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:36,607 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:36,878 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:36,897 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:37,125 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:37,146 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:37,380 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:37,399 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:37,636 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:37,655 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:37,931 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:37,951 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:38,236 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:38,252 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:38,534 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:38,552 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:38,793 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:38,811 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:39,077 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:39,096 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:39,751 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:39,774 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:40,136 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:40,156 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:40,439 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:40,479 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:40,770 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:40,791 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:41,128 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:41,145 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:41,436 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:41,454 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:41,747 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:41,763 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:42,003 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:42,020 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:42,248 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:42,264 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:42,486 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:42,505 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:42,736 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:42,753 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:42,993 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:43,013 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:43,264 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:43,285 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:43,610 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:43,630 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:43,867 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:43,885 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:44,134 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:44,153 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:44,387 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:44,407 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:44,639 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:44,660 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:44,935 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:44,960 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:45,310 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:45,335 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:45,636 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:45,660 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:45,956 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:45,988 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:46,311 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:46,333 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:46,597 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:46,619 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:46,954 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:47,020 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:47,878 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:47,899 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:48,171 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:48,196 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:48,526 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:48,560 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:48,919 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:48,941 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:49,343 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:49,367 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:49,739 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:49,769 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:50,135 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:50,170 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:50,523 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:50,546 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:50,813 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:50,835 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:51,575 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:51,598 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:51,857 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:51,880 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:52,139 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:52,162 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:52,420 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:52,439 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:52,803 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:52,830 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:53,204 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:53,227 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:53,531 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:53,557 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:53,883 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:53,905 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:54,201 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:54,226 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:54,539 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:54,563 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:54,847 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:54,871 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:55,169 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:55,196 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:55,519 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:55,549 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:55,990 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:56,045 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:56,395 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:56,417 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:56,684 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:56,707 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:56,972 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:56,998 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:57,305 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:57,328 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:57,600 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:57,627 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:57,895 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:57,919 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:58,205 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:58,225 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:58,504 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:58,527 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:58,921 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:58,972 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:59,537 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:59,564 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:24:59,864 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:24:59,887 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:00,206 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:00,230 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:00,555 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:00,581 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:00,885 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:00,910 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:01,221 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:01,254 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:01,673 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:01,701 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:01,971 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:01,995 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:02,268 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:02,295 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:02,609 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:02,634 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:02,916 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:02,939 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:03,229 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:03,250 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:03,547 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:03,574 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:04,308 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:04,340 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:04,743 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:04,775 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:05,206 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:05,271 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:05,761 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:05,793 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:06,137 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:06,161 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:07,323 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:07,368 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:07,693 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:07,719 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:08,026 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:08,048 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:08,362 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:08,386 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:08,781 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:08,809 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:09,255 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:09,284 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:09,707 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:09,740 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:10,116 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:10,140 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:10,458 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:10,480 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:10,847 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:10,874 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:11,207 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:11,232 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:11,558 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:11,589 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:11,919 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:25:11,945 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:25:18,291 [DEBUG] UI: férias inicializadas
+2025-10-16 21:25:18,292 [DEBUG] UI: histórico inicial atualizado
+2025-10-16 21:25:18,329 [DEBUG] UI: SetSizer/Layout finalizados
+2025-10-16 21:25:18,330 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-10-16 21:25:18,330 [INFO] Diagnóstico gerado
+2025-10-16 21:31:08,433 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-16 21:31:08,433 [DEBUG] UI: sizer principal criado
+2025-10-16 21:31:08,516 [DEBUG] UI: notebook criado
+2025-10-16 21:31:08,591 [DEBUG] UI: aba Histórico adicionada
+2025-10-16 21:31:08,626 [DEBUG] UI: aba Férias adicionada
+2025-10-16 21:31:08,650 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:31:08,661 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:31:08,661 [DEBUG] UI: férias inicializadas
+2025-10-16 21:31:08,663 [DEBUG] UI: histórico inicial atualizado
+2025-10-16 21:31:08,676 [DEBUG] UI: SetSizer/Layout finalizados
+2025-10-16 21:31:08,677 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-10-16 21:31:08,677 [INFO] Diagnóstico gerado
+2025-10-16 21:31:16,204 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:31:16,215 [DEBUG] Lista de férias atualizada: 15 itens
+2025-10-16 21:31:16,457 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:31:16,461 [DEBUG] Lista de férias atualizada: 15 itens
+2025-10-16 21:31:17,640 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:31:17,645 [DEBUG] Lista de férias atualizada: 15 itens
+2025-10-16 21:31:17,785 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:31:17,806 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-16 21:31:24,661 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:31:24,665 [DEBUG] Lista de férias atualizada: 5 itens
+2025-10-16 21:31:31,889 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-16 21:31:31,912 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-18 13:49:13,505 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-10-18 13:49:13,506 [DEBUG] UI: sizer principal criado
+2025-10-18 13:49:13,594 [DEBUG] UI: notebook criado
+2025-10-18 13:49:13,668 [DEBUG] UI: aba Histórico adicionada
+2025-10-18 13:49:13,704 [DEBUG] UI: aba Férias adicionada
+2025-10-18 13:49:13,734 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-10-18 13:49:13,746 [DEBUG] Lista de férias atualizada: 69 itens
+2025-10-18 13:49:13,746 [DEBUG] UI: férias inicializadas
+2025-10-18 13:49:13,756 [DEBUG] UI: histórico inicial atualizado
+2025-10-18 13:49:13,769 [DEBUG] UI: SetSizer/Layout finalizados
+2025-10-18 13:49:13,771 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-10-18 13:49:13,771 [INFO] Diagnóstico gerado
+2025-11-05 14:05:23,291 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-05 14:05:23,291 [DEBUG] UI: sizer principal criado
+2025-11-05 14:05:23,392 [DEBUG] UI: notebook criado
+2025-11-05 14:05:23,471 [DEBUG] UI: aba Histórico adicionada
+2025-11-05 14:05:23,515 [DEBUG] UI: aba Férias adicionada
+2025-11-05 14:05:23,557 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-05 14:05:23,573 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-05 14:05:23,573 [DEBUG] UI: férias inicializadas
+2025-11-05 14:05:23,585 [DEBUG] UI: histórico inicial atualizado
+2025-11-05 14:05:23,599 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-05 14:05:23,602 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-05 14:05:23,602 [INFO] Diagnóstico gerado
+2025-11-09 03:09:05,577 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-09 03:09:05,577 [DEBUG] UI: sizer principal criado
+2025-11-09 03:09:05,648 [DEBUG] UI: notebook criado
+2025-11-09 03:09:05,713 [DEBUG] UI: aba Histórico adicionada
+2025-11-09 03:09:05,744 [DEBUG] UI: aba Férias adicionada
+2025-11-09 03:09:05,772 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-09 03:09:05,782 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-09 03:09:05,782 [DEBUG] UI: férias inicializadas
+2025-11-09 03:09:05,795 [DEBUG] UI: histórico inicial atualizado
+2025-11-09 03:09:05,805 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-09 03:09:05,807 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-09 03:09:05,807 [INFO] Diagnóstico gerado
+2025-11-09 03:14:54,846 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-09 03:14:54,846 [DEBUG] UI: sizer principal criado
+2025-11-09 03:14:54,913 [DEBUG] UI: notebook criado
+2025-11-09 03:14:54,972 [DEBUG] UI: aba Histórico adicionada
+2025-11-09 03:14:55,003 [DEBUG] UI: aba Férias adicionada
+2025-11-09 03:14:55,022 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-09 03:14:55,034 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-09 03:14:55,034 [DEBUG] UI: férias inicializadas
+2025-11-09 03:14:55,035 [DEBUG] UI: histórico inicial atualizado
+2025-11-09 03:14:55,047 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-09 03:14:55,049 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-09 03:14:55,049 [INFO] Diagnóstico gerado
+2025-11-09 03:20:41,416 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-09 03:20:41,416 [DEBUG] UI: sizer principal criado
+2025-11-09 03:20:41,486 [DEBUG] UI: notebook criado
+2025-11-09 03:20:41,540 [DEBUG] UI: aba Histórico adicionada
+2025-11-09 03:20:41,571 [DEBUG] UI: aba Férias adicionada
+2025-11-09 03:20:41,590 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-09 03:20:41,600 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-09 03:20:41,600 [DEBUG] UI: férias inicializadas
+2025-11-09 03:20:41,602 [DEBUG] UI: histórico inicial atualizado
+2025-11-09 03:20:41,612 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-09 03:20:41,614 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-09 03:20:41,614 [INFO] Diagnóstico gerado
+2025-11-09 03:26:04,282 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-09 03:26:04,282 [DEBUG] UI: sizer principal criado
+2025-11-09 03:26:04,365 [DEBUG] UI: notebook criado
+2025-11-09 03:26:04,441 [DEBUG] UI: aba Histórico adicionada
+2025-11-09 03:26:04,480 [DEBUG] UI: aba Férias adicionada
+2025-11-09 03:26:04,498 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-09 03:26:04,508 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-09 03:26:04,508 [DEBUG] UI: férias inicializadas
+2025-11-09 03:26:04,509 [DEBUG] UI: histórico inicial atualizado
+2025-11-09 03:26:04,520 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-09 03:26:04,522 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-09 03:26:04,522 [INFO] Diagnóstico gerado
+2025-11-09 03:46:27,024 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-09 03:46:27,024 [DEBUG] UI: sizer principal criado
+2025-11-09 03:46:27,096 [DEBUG] UI: notebook criado
+2025-11-09 03:46:27,169 [DEBUG] UI: aba Histórico adicionada
+2025-11-09 03:46:27,203 [DEBUG] UI: aba Férias adicionada
+2025-11-09 03:46:27,234 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-09 03:46:27,245 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-09 03:46:27,245 [DEBUG] UI: férias inicializadas
+2025-11-09 03:46:27,254 [DEBUG] UI: histórico inicial atualizado
+2025-11-09 03:46:27,266 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-09 03:46:27,268 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-09 03:46:27,268 [INFO] Diagnóstico gerado
+2025-11-09 03:49:58,121 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-09 03:49:58,121 [DEBUG] UI: sizer principal criado
+2025-11-09 03:49:58,198 [DEBUG] UI: notebook criado
+2025-11-09 03:49:58,248 [DEBUG] UI: aba Histórico adicionada
+2025-11-09 03:49:58,279 [DEBUG] UI: aba Férias adicionada
+2025-11-09 03:49:58,298 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-09 03:49:58,308 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-09 03:49:58,308 [DEBUG] UI: férias inicializadas
+2025-11-09 03:49:58,309 [DEBUG] UI: histórico inicial atualizado
+2025-11-09 03:49:58,321 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-09 03:49:58,322 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-09 03:49:58,322 [INFO] Diagnóstico gerado
+2025-11-09 04:07:09,723 [DEBUG] Inicializando FinanceiroPanel (__init__)
+2025-11-09 04:07:09,723 [DEBUG] UI: sizer principal criado
+2025-11-09 04:07:09,796 [DEBUG] UI: notebook criado
+2025-11-09 04:07:09,857 [DEBUG] UI: aba Histórico adicionada
+2025-11-09 04:07:09,894 [DEBUG] UI: aba Férias adicionada
+2025-11-09 04:07:09,912 [DEBUG] Atualizando lista de férias (sem reconstruir UI)
+2025-11-09 04:07:09,923 [DEBUG] Lista de férias atualizada: 69 itens
+2025-11-09 04:07:09,923 [DEBUG] UI: férias inicializadas
+2025-11-09 04:07:09,924 [DEBUG] UI: histórico inicial atualizado
+2025-11-09 04:07:09,934 [DEBUG] UI: SetSizer/Layout finalizados
+2025-11-09 04:07:09,935 [INFO] Relatório diagnóstico gerado em data\logs\financeiro_diagnostico.txt
+2025-11-09 04:07:09,935 [INFO] Diagnóstico gerado

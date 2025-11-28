@@ -1,0 +1,786 @@
+[
+    {
+        "ano": "2013",
+        "salario_minimo": "678,00",
+        "salario_familia_valor": "23,36",
+        "salario_familia_limite": "971,78",
+        "vale_transporte": "2,34",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1247.70"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1247.71",
+                "max": "2079.50"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2079.51",
+                "max": "4159.00"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1710.78",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1710.79",
+                "max": "2563.91",
+                "redutor": "128.31"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2563.92",
+                "max": "3418.59",
+                "redutor": "3206.00"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3418.60",
+                "max": "4271.59",
+                "redutor": "5770.00"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4271.59",
+                "max": "999999.00",
+                "redutor": "7905.80"
+            }
+        ]
+    },
+    {
+        "ano": "2014",
+        "salario_minimo": "724,00",
+        "salario_familia_valor": "24,66",
+        "salario_familia_limite": "1025,81",
+        "vale_transporte": "2,40",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1317.07"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1317.08",
+                "max": "2195.12"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2195.13",
+                "max": "4390.24"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1787.77",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1787.78",
+                "max": "2679.29",
+                "redutor": "134.08"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2679.30",
+                "max": "3572.43",
+                "redutor": "335.03"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3572.44",
+                "max": "4463.81",
+                "redutor": "602.96"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4463.81",
+                "max": "999999.00",
+                "redutor": "826.15"
+            }
+        ]
+    },
+    {
+        "ano": "2015",
+        "salario_minimo": "788,00",
+        "salario_familia_valor": "26,20",
+        "salario_familia_limite": "1089,72",
+        "vale_transporte": "2,70",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1399.12"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1399.13",
+                "max": "2331.88"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2331.89",
+                "max": "4663.75"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2016",
+        "salario_minimo": "880,00",
+        "salario_familia_valor": "29,16",
+        "salario_familia_limite": "1212,64",
+        "vale_transporte": "2,70",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1556.74"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1556.95",
+                "max": "2594.92"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2594.93",
+                "max": "5189.82"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2017",
+        "salario_minimo": "937,00",
+        "salario_familia_valor": "31,07",
+        "salario_familia_limite": "1292,43",
+        "vale_transporte": "3,10",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1659.38"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1659.39",
+                "max": "2765.66"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2765.67",
+                "max": "5531.31"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2018",
+        "salario_minimo": "954,00",
+        "salario_familia_valor": "31,71",
+        "salario_familia_limite": "1319,18",
+        "vale_transporte": "3,30",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1693.72"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1693.73",
+                "max": "2822.90"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2822.91",
+                "max": "5645.80"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2019",
+        "salario_minimo": "998,00",
+        "salario_familia_valor": "32,80",
+        "salario_familia_limite": "1364,43",
+        "vale_transporte": "3,60",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1751.81"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1751.82",
+                "max": "2919.72"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2919.73",
+                "max": "5839.45"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2020",
+        "salario_minimo": "1045,00",
+        "salario_familia_valor": "48,62",
+        "salario_familia_limite": "1425,56",
+        "vale_transporte": "3,60",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1045.00"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1045.01",
+                "max": "2089.60"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2089.61",
+                "max": "3134.40"
+            },
+            {
+                "aliquota": "14.0",
+                "min": "3134.41",
+                "max": "6101.06"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2021",
+        "salario_minimo": "1100,00",
+        "salario_familia_valor": "51,27",
+        "salario_familia_limite": "1503,25",
+        "vale_transporte": "3,60",
+        "vale_alimentacao": "32,37",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1100.00"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1100.01",
+                "max": "2203.48"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2203.49",
+                "max": "3305.22"
+            },
+            {
+                "aliquota": "14.0",
+                "min": "3305.23",
+                "max": "6433.57"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2022",
+        "salario_minimo": "1212,00",
+        "salario_familia_valor": "56,47",
+        "salario_familia_limite": "1655,98",
+        "vale_transporte": "4,00",
+        "vale_alimentacao": "33,34",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1212.00"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1212.01",
+                "max": "2427.35"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2427.36",
+                "max": "3641.03"
+            },
+            {
+                "aliquota": "14.0",
+                "min": "3641.04",
+                "max": "7087.22"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "869.36"
+            }
+        ]
+    },
+    {
+        "ano": "2023",
+        "salario_minimo": "1320,00",
+        "salario_familia_valor": "59,82",
+        "salario_familia_limite": "1754,18",
+        "vale_transporte": "4,00",
+        "vale_alimentacao": "36,94",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1302.00"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1302.01",
+                "max": "2571.29"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2571.30",
+                "max": "3856.94"
+            },
+            {
+                "aliquota": "14.0",
+                "min": "3856.95",
+                "max": "7507.49"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "884.96"
+            }
+        ]
+    },
+    {
+        "ano": "2024",
+        "salario_minimo": "1412,00",
+        "salario_familia_valor": "62,04",
+        "salario_familia_limite": "1819,26",
+        "vale_transporte": "4,00",
+        "vale_alimentacao": "41,41",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1412.00"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1412.01",
+                "max": "2666.68"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2666.69",
+                "max": "4000.03"
+            },
+            {
+                "aliquota": "14.0",
+                "min": "4000.04",
+                "max": "7786.02"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "896.00"
+            }
+        ]
+    },
+    {
+        "ano": "2025",
+        "salario_minimo": "1518,00",
+        "salario_familia_valor": "65,00",
+        "salario_familia_limite": "1906,04",
+        "vale_transporte": "4,60",
+        "vale_alimentacao": "41,41",
+        "fgts_aliquota": "8,00",
+        "inss_faixas": [
+            {
+                "aliquota": "7.5",
+                "min": "0.00",
+                "max": "1518.00"
+            },
+            {
+                "aliquota": "9.0",
+                "min": "1518.01",
+                "max": "2793.88"
+            },
+            {
+                "aliquota": "12.0",
+                "min": "2793.89",
+                "max": "4190.83"
+            },
+            {
+                "aliquota": "14.0",
+                "min": "4190.84",
+                "max": "8157.41"
+            }
+        ],
+        "irrf_faixas": [
+            {
+                "aliquota": "0.0",
+                "min": "0.00",
+                "max": "1903.98",
+                "redutor": "0.00"
+            },
+            {
+                "aliquota": "7.5",
+                "min": "1903.99",
+                "max": "2826.65",
+                "redutor": "142.80"
+            },
+            {
+                "aliquota": "15.0",
+                "min": "2826.66",
+                "max": "3751.05",
+                "redutor": "354.80"
+            },
+            {
+                "aliquota": "22.5",
+                "min": "3751.06",
+                "max": "4664.68",
+                "redutor": "636.13"
+            },
+            {
+                "aliquota": "27.5",
+                "min": "4664.68",
+                "max": "999999.00",
+                "redutor": "908.73"
+            }
+        ]
+    }
+]
